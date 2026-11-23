@@ -20,6 +20,8 @@ Puis ouvrir http://127.0.0.1:8000.
 - `index.html` : textes, projets, liens, schéma SVG et coordonnées.
 - `style.css` : couleurs, typographie, mise en page et adaptations mobile.
 - `cv_samir.pdf` : CV proposé par les deux boutons du site ; remplacer ce PDF pour actualiser le document téléchargé.
+- `sitemap.xml` : liste la page principale et le CV pour les moteurs de recherche.
+- `robots.txt` : indique aux moteurs de recherche l'adresse du sitemap.
 - `favicon.png` : icône du site en PNG, 96 × 96 pixels, déclarée dans le HTML pour les navigateurs et les moteurs de recherche.
 - `favicon.svg` : source vectorielle du logo « sg. », conservée pour les modifications.
 
@@ -30,7 +32,7 @@ Les détails du projet LACL s'ouvrent avec « Mes contributions », sans JavaScr
 
 ## Publication sur GitHub Pages
 
-Placer `index.html`, `style.css`, `favicon.png`, `favicon.svg`, `CNAME`, `.nojekyll`, `cv_samir.pdf` à la racine du dépôt `samirgueblaoui.github.io`.
+Placer `index.html`, `style.css`, `favicon.png`, `favicon.svg`, `CNAME`, `.nojekyll`, `cv_samir.pdf`, `sitemap.xml` et `robots.txt` à la racine du dépôt `samirgueblaoui.github.io`.
 Dans Settings → Pages : Deploy from a branch → main → / (root) → Save.
 
 Le domaine personnalisé est `samirgueblaoui.fr`, déclaré dans les réglages GitHub Pages et dans le fichier `CNAME`. Le site utilise des polices système et ne dépend d'aucune ressource distante pour s'afficher. Les liens GitHub et email fonctionnent par navigation.
