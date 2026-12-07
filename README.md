@@ -15,7 +15,7 @@ Puis ouvrir <http://127.0.0.1:8000>.
 
 ## Contenu
 
-- `index.html` : présentation, liste des cinq projets et coordonnées.
+- `index.html` : présentation, liste des projets et coordonnées.
 - `style.css` : typographie, mise en page, styles mobiles et impression.
 - `fonts/` : polices Latin Modern au format WOFF2, provenance et licences.
 - `favicon.svg` : icône du site.
